@@ -1,8 +1,10 @@
 # Loomwake
 
+**Live Game:** https://bnbek-1.github.io/loomwake/
+
 You've got 60 seconds to weave as many threads as you can. Tap as the thread crosses the glowing eye. The moving end pins down, the other end swings free, and you've already set up your next shot.
 
-[Download Loomwake](https://github.com/BNBEK-1/NORMI-1/archive/refs/heads/main.zip) · Unzip it and open `index.html` on your phone or computer.
+[Download Loomwake](https://github.com/BNBEK-1/loomwake/archive/refs/heads/main.zip) · Unzip it and open `index.html` on your phone or computer.
 
 ![A Loomwake run with a glowing green thread and an eight-shot streak](screenshots/loomwake-play.png)
 
